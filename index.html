@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" id="overview">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guo Lab @ Purdue ECE - Snapshot Computational Imaging with Multifunctional Metasurfaces</title>
+  <meta name="description" content="A Guo Lab course on single-exposure imaging with multifunctional metasurfaces. Watch the course trailer and explore MetaHDR, MetaH2, and MetaSpectra+.">
+  <meta name="theme-color" content="#202123">
+  <link rel="icon" type="image/png" href="media/lab-logo.png">
+  <link rel="preload" as="image" href="media/trailer-titled-first-frame.webp" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#papers">Skip to Papers</a>
+  <main id="main">
+    <section id="trailer" class="trailer" aria-label="Course trailer">
+      <div class="spill left" aria-hidden="true"><canvas width="14" height="64"></canvas></div>
+      <div class="screen">
+        <video controls autoplay muted playsinline preload="auto" width="1920" height="800"
+               poster="media/trailer-titled-first-frame.webp" src="media/course-trailer-titled.mp4"
+               aria-label="Snapshot Computational Imaging with Multifunctional Metasurfaces — Guo Lab trailer with English captions">
+          <a href="media/course-trailer-titled.mp4" download>Download the captioned trailer (MP4)</a>
+        </video>
+      </div>
+      <div class="spill right" aria-hidden="true"><canvas width="14" height="64"></canvas></div>
+      <p class="playback-error" hidden>Video playback is unavailable in this browser. <a href="media/course-trailer-titled.mp4" download>Download the captioned trailer (MP4)</a></p>
+    </section>
+
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13 2.7H6A1.7 1.7 0 0 0 4.3 4.4v15.2A1.7 1.7 0 0 0 6 21.3h12a1.7 1.7 0 0 0 1.7-1.7V9.4z"/><path d="M13 3v6.4h6.3M8.4 13.4h7.2m-7.2 3.8h5.3"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4" ry="9.25"/><path d="M3 12h18"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7.2 6.8-5.1 5.1 5.1 5.2M16.8 6.8l5.1 5.1-5.1 5.2M14.2 3.8l-4.4 16.4"/></symbol>
+  </svg>
+    <section class="wrap readings" id="papers" tabindex="-1" aria-labelledby="papers-title">
+      <h1 id="papers-title">Papers<a class="anchor" href="#papers" aria-label="Link to Papers">#</a></h1>
+      <div class="paper-list">
+        <article id="metaspectra" aria-labelledby="spectra-title">
+          <a class="graphic" href="https://arxiv.org/abs/2603.09116" target="_blank" rel="noopener noreferrer" aria-label="Open MetaSpectra+ paper"><img loading="lazy" src="media/metaspectra-plus.png" width="1280" height="1133" alt="MetaSpectra+ forms four images of a teddy bear on a single sensor"></a>
+          <div class="publication">
+            <div class="venue">CVPR <span>2026</span> <span>Oral</span>
+              <span class="recognition"><a href="https://cvpr.thecvf.com/virtual/2026/events/AwardCandidates2026#:~:text=MetaSpectra%2B" target="_blank" rel="noopener noreferrer" title="CVPR 2026 Award Candidates">Best Paper Award Candidate</a></span>
+            </div>
+            <h2 id="spectra-title"><a href="https://arxiv.org/abs/2603.09116" target="_blank" rel="noopener noreferrer">MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging</a></h2>
+            <p class="authors">Yuxuan Liu*, Wei Xu*, and Qi Guo <small class="equal">*Equal contribution</small></p>
+            <div class="resources">
+              <a href="https://arxiv.org/pdf/2603.09116" target="_blank" rel="noopener noreferrer" aria-label="Read the MetaSpectra+ paper"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Read paper</a>
+              <a href="https://meta-imaging.qiguo.org/" target="_blank" rel="noopener noreferrer" aria-label="MetaSpectra+ project page"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Project page</a>
+            </div>
+          </div>
+        </article>
+        <article id="metah2" aria-labelledby="h2-title">
+          <a class="graphic" href="https://arxiv.org/abs/2507.08282" target="_blank" rel="noopener noreferrer" aria-label="Open MetaH2 paper"><img loading="lazy" src="media/metah2.jpg" width="1178" height="824" alt="MetaH2 optical layout with a lens, metasurface, and monochrome sensor"></a>
+          <div class="publication">
+            <div class="venue">ICIP <span>2025</span></div>
+            <h2 id="h2-title"><a href="https://arxiv.org/abs/2507.08282" target="_blank" rel="noopener noreferrer">MetaH2: A Snapshot Metasurface HDR Hyperspectral Camera</a></h2>
+            <p class="authors">Yuxuan Liu and Qi Guo</p>
+            <div class="resources">
+              <a href="https://arxiv.org/pdf/2507.08282" target="_blank" rel="noopener noreferrer" aria-label="Read the MetaH2 paper"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Read paper</a>
+              <a href="https://meta-imaging.qiguo.org/" target="_blank" rel="noopener noreferrer" aria-label="MetaH2 project page (currently opens MetaSpectra+)"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Project page</a>
+            </div>
+          </div>
+        </article>
+        <article id="metahdr" aria-labelledby="hdr-title">
+          <a class="graphic" href="https://preprints.opticaopen.org/articles/preprint/MetaHDR_Single_Shot_High-Dynamic_Range_Imaging_and_Sensing_using_a_Multifunctional_Metasurface/25719513" target="_blank" rel="noopener noreferrer" aria-label="Open MetaHDR paper"><img loading="lazy" src="media/metahdr.png" width="1133" height="884" alt="MetaHDR measurements at different light levels"></a>
+          <div class="publication">
+            <div class="venue">Optics Express <span>2024</span>
+              <span class="recognition"><a href="https://opg.optica.org/spotlight/summary.cfm?id=553173" target="_blank" rel="noopener noreferrer" title="Spotlight on Optics — MetaHDR">Spotlight on Optics</a></span>
+            </div>
+            <h2 id="hdr-title"><a href="https://preprints.opticaopen.org/articles/preprint/MetaHDR_Single_Shot_High-Dynamic_Range_Imaging_and_Sensing_using_a_Multifunctional_Metasurface/25719513" target="_blank" rel="noopener noreferrer">MetaHDR: Single-Shot High-Dynamic Range Imaging and Sensing using a Multifunctional Metasurface</a></h2>
+            <p class="authors">Charles Brookshire*, Yuxuan Liu*, Yuanrui Chen, Wei-Ting Chen, and Qi Guo <small class="equal">*Equal contribution</small></p>
+            <div class="resources">
+              <a href="https://preprints.opticaopen.org/articles/preprint/MetaHDR_Single_Shot_High-Dynamic_Range_Imaging_and_Sensing_using_a_Multifunctional_Metasurface/25719513" target="_blank" rel="noopener noreferrer" aria-label="Read the MetaHDR paper"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Read paper</a>
+              <a href="https://meta-imaging.qiguo.org/" target="_blank" rel="noopener noreferrer" aria-label="MetaHDR project page (currently opens MetaSpectra+)"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Project page</a>
+            </div>
+          </div>
+        </article>
+        <p class="all-publications"><a href="https://www.qiguo.org/publication/" target="_blank" rel="noopener noreferrer">All Guo Lab publications</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
